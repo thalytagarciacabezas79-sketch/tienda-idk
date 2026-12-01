@@ -1,0 +1,106 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: aliceblue;
+    color: #333;
+    margin: 0;
+}
+
+/*encabezado*/
+header {
+    background-color: rgb(59, 192, 216);
+    color: rgb(192, 182, 103);
+    text-align: center;
+    padding: 10px 10px;
+}
+
+main{
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+
+}
+
+h2 {
+    text-align: center;
+}
+
+
+
+/*Organiza las tarjetas y permite que bajen a otra fila*/
+.productos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+/*Tajeta de cada producto*/
+.producto {
+    background-color: white;
+    width: 240px;
+    max-width: 100%;
+    padding: 20px;
+    border: 1px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(237, 236, 238, 0.434);
+
+}
+/* imagenes con el mismo espacio*/
+.producto img {
+    width: 100%;
+    height: 160px;
+    object-fit: contain;
+
+}
+
+.precio {
+    color: rgb(31, 31, 32);
+    font-size: 22px;
+    font-weight: bold;
+}
+
+button {
+    background-color: rgb(28, 84, 236);
+    color: #333;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: aqua;
+}
+
+footer {
+    background-color: aquamarine;
+    color: white;
+    text-align: center;
+    padding: 15;
+    margin-top: 25px;
+}
+nav a{
+    color: white;
+
+  
+}
+
+.descuento {
+    background-color: red;
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+    padding: 2px 6px;
+    display: inline-block;
+}
+
+article.producto del {
+    color: gray;
+    font-size: 0.9rem;
+}
